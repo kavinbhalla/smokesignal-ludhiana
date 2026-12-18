@@ -1,15 +1,15 @@
 {
-  "forecast_generated_on": "2026-12-17",
-  "today_pm25": 132.9,
-  "today_category": "Very Poor",
-  "tomorrow_pm25_xgb": 130.4,
-  "tomorrow_category_xgb": "Very Poor",
-  "tomorrow_pm25_baseline": 132.9,
-  "fire_count_150km_today": 10,
-  "nw_cluster_fires_today": 6,
-  "wind_speed_kmh": 5.9,
-  "wind_dir_deg": 302.0,
-  "blh_m": 184.0,
+  "forecast_generated_on": "2026-12-18",
+  "today_pm25": 75.7,
+  "today_category": "Moderate",
+  "tomorrow_pm25_xgb": 88.9,
+  "tomorrow_category_xgb": "Moderate",
+  "tomorrow_pm25_baseline": 75.7,
+  "fire_count_150km_today": 6,
+  "nw_cluster_fires_today": 2,
+  "wind_speed_kmh": 6.8,
+  "wind_dir_deg": 310.0,
+  "blh_m": 167.0,
   "best_lag_hours": 32,
   "metrics_2024_2025": {
     "baseline_mae": 10.63,
@@ -24,28 +24,28 @@
   "top_shap_drivers": [
     {
       "feature": "pm25_today",
-      "value": 132.91,
-      "shap_impact_ugm3": 24.66
-    },
-    {
-      "feature": "pm25_roll3",
-      "value": 119.7,
-      "shap_impact_ugm3": 17.57
+      "value": 75.73,
+      "shap_impact_ugm3": 9.1
     },
     {
       "feature": "blh_mean",
-      "value": 183.75,
-      "shap_impact_ugm3": 8.84
+      "value": 166.88,
+      "shap_impact_ugm3": 7.36
+    },
+    {
+      "feature": "pm25_roll3",
+      "value": 114.19,
+      "shap_impact_ugm3": -7.34
     },
     {
       "feature": "temp_mean",
-      "value": 11.81,
-      "shap_impact_ugm3": 4.51
+      "value": 10.87,
+      "shap_impact_ugm3": 4.58
     },
     {
-      "feature": "pm25_lag1",
-      "value": 137.03,
-      "shap_impact_ugm3": 2.68
+      "feature": "blh_min",
+      "value": 15.0,
+      "shap_impact_ugm3": -1.83
     }
   ]
 }
